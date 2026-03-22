@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Tripad K — Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <div class="nav-logo">TK<span class="dot">.</span></div>
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#education">Education</a></li>
+      <li><a href="#contact" class="nav-cta">Contact</a></li>
+    </ul>
+    <div class="nav-toggle" id="navToggle">
+      <span></span><span></span><span></span>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="hero-bg-grid"></div>
+    <div class="hero-content">
+      <p class="hero-eyebrow">Hello, I'm</p>
+      <h1 class="hero-name">Tripad K<span class="accent">.</span></h1>
+      <p class="hero-tagline">Aspiring Software Developer <span class="sep">|</span> Problem Solver</p>
+      <div class="hero-actions">
+        <a href="#projects" class="btn btn-primary">View My Work</a>
+        <a href="#contact" class="btn btn-outline">Get In Touch</a>
+      </div>
+    </div>
+    <div class="hero-scroll-hint">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="section" id="about">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-number">01</span>
+        <h2 class="section-title">About Me</h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-text">
+          <p>I'm a passionate Computer Science student at VNR VJIET, driven by curiosity and a love for building things that matter. I thrive at the intersection of clean code and creative problem-solving, turning complex challenges into elegant, user-focused solutions.</p>
+          <p>Whether it's developing web applications, exploring machine learning, or architecting backend systems, I bring dedication and attention to detail to everything I build. I believe great software is both technically sound and genuinely useful.</p>
+          <p>Outside of coding, I'm constantly learning — keeping up with the latest in AI, open source, and developer tooling. I'm eager to collaborate, grow, and contribute to projects that push the boundaries of what's possible.</p>
+        </div>
+        <div class="about-card-stack">
+          <div class="about-stat-card">
+            <span class="stat-number">3+</span>
+            <span class="stat-label">Projects Built</span>
+          </div>
+          <div class="about-stat-card accent-card">
+            <span class="stat-number">5+</span>
+            <span class="stat-label">Technologies</span>
+          </div>
+          <div class="about-stat-card">
+            <span class="stat-number">2028</span>
+            <span class="stat-label">Expected Grad</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section class="section section-alt" id="skills">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-number">02</span>
+        <h2 class="section-title">Skills</h2>
+      </div>
+      <div class="skills-categories">
+        <div class="skill-group">
+          <h3 class="skill-group-title">Frontend</h3>
+          <div class="skill-tags">
+            <span class="skill-tag">HTML</span>
+            <span class="skill-tag">CSS</span>
+            <span class="skill-tag">JavaScript</span>
+          </div>
+        </div>
+        <div class="skill-group">
+          <h3 class="skill-group-title">Backend & Languages</h3>
+          <div class="skill-tags">
+            <span class="skill-tag">Python</span>
+            <span class="skill-tag">SQL</span>
+            <span class="skill-tag">Flask</span>
+          </div>
+        </div>
+        <div class="skill-group">
+          <h3 class="skill-group-title">Tools & Platforms</h3>
+          <div class="skill-tags">
+            <span class="skill-tag">Git</span>
+            <span class="skill-tag">GitHub</span>
+            <span class="skill-tag">VS Code</span>
+          </div>
+        </div>
+        <div class="skill-group">
+          <h3 class="skill-group-title">Concepts</h3>
+          <div class="skill-tags">
+            <span class="skill-tag">Machine Learning</span>
+            <span class="skill-tag">REST APIs</span>
+            <span class="skill-tag">OOP</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section class="section" id="projects">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-number">03</span>
+        <h2 class="section-title">Projects</h2>
+      </div>
+      <div class="projects-grid">
+
+        <div class="project-card">
+          <div class="project-card-top">
+            <div class="project-icon">📄</div>
+            <div class="project-num">01</div>
+          </div>
+          <h3 class="project-title">Paper2Podcast</h3>
+          <p class="project-desc">Converts research papers into digestible summaries, structured notes, flashcards, and audio — making academic content accessible and engaging.</p>
+          <div class="project-tags">
+            <span>Python</span>
+            <span>NLP</span>
+            <span>TTS</span>
+          </div>
+        </div>
+
+        <div class="project-card project-card-featured">
+          <div class="project-card-top">
+            <div class="project-icon">🏆</div>
+            <div class="project-num">02</div>
+          </div>
+          <h3 class="project-title">Faculty Achievement Website</h3>
+          <p class="project-desc">A centralized platform that tracks, organizes, and showcases faculty achievements — streamlining academic recognition and institutional reporting.</p>
+          <div class="project-tags">
+            <span>HTML/CSS</span>
+            <span>JavaScript</span>
+            <span>Flask</span>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-card-top">
+            <div class="project-icon">🎬</div>
+            <div class="project-num">03</div>
+          </div>
+          <h3 class="project-title">Movie Recommendation System</h3>
+          <p class="project-desc">An intelligent system that suggests personalized movies based on user preferences using collaborative filtering and content-based algorithms.</p>
+          <div class="project-tags">
+            <span>Python</span>
+            <span>ML</span>
+            <span>Pandas</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- EDUCATION -->
+  <section class="section section-alt" id="education">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-number">04</span>
+        <h2 class="section-title">Education</h2>
+      </div>
+      <div class="education-timeline">
+        <div class="edu-card">
+          <div class="edu-icon">🎓</div>
+          <div class="edu-body">
+            <div class="edu-meta">
+              <span class="edu-year">2024 — 2028</span>
+              <span class="edu-badge">Current</span>
+            </div>
+            <h3 class="edu-degree">Bachelor of Technology</h3>
+            <p class="edu-school">VNR Vignana Jyothi Institute of Engineering & Technology</p>
+            <p class="edu-detail">Computer Science & Engineering</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="section" id="contact">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-number">05</span>
+        <h2 class="section-title">Contact</h2>
+      </div>
+      <div class="contact-wrapper">
+        <p class="contact-intro">I'm always open to new opportunities, collaborations, or just a good conversation. Let's build something great together.</p>
+        <div class="contact-links">
+          <a href="/cdn-cgi/l/email-protection#493d3b2039282d7b7f7f70092e24282025672a2624" class="contact-card">
+            <span class="contact-icon">✉️</span>
+            <div class="contact-info">
+              <span class="contact-label">Email</span>
+              <span class="contact-value"><span class="__cf_email__" data-cfemail="e99d9b8099888ddbdfdfd0a98e84888085c78a8684">[email&#160;protected]</span></span>
+            </div>
+            <span class="contact-arrow">→</span>
+          </a>
+          <a href="https://www.github.com/tripadk" target="_blank" rel="noopener" class="contact-card">
+            <span class="contact-icon">🐙</span>
+            <div class="contact-info">
+              <span class="contact-label">GitHub</span>
+              <span class="contact-value">github.com/tripadk</span>
+            </div>
+            <span class="contact-arrow">→</span>
+          </a>
+        </div>
+        <a href="/cdn-cgi/l/email-protection#d4a0a6bda4b5b0e6e2e2ed94b3b9b5bdb8fab7bbb9" class="btn btn-primary btn-large">Say Hello 👋<
